@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://reefarchive.org/atlas/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.318Z</lastmod>
-  </url>
-  <url>
-    <loc>https://reefarchive.org/about/vocabulary/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.318Z</lastmod>
-  </url>
-  <url>
-    <loc>https://reefarchive.org/collections/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.444Z</lastmod>
-  </url>
-  <url>
     <loc>https://reefarchive.org/collections/RADP0001/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.319Z</lastmod>
+    <lastmod>2026-12-09T22:58:30.332Z</lastmod>
   </url>
   <url>
-    <loc>https://reefarchive.org/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.445Z</lastmod>
-  </url>
-  <url>
-    <loc>https://reefarchive.org/about/contribute/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.318Z</lastmod>
+    <loc>https://reefarchive.org/atlas/index.html</loc>
+    <lastmod>2026-12-09T22:58:30.331Z</lastmod>
   </url>
   <url>
     <loc>https://reefarchive.org/about/about/index.html</loc>
-    <lastmod>2026-12-08T19:56:06.318Z</lastmod>
+    <lastmod>2026-12-09T22:58:30.331Z</lastmod>
+  </url>
+  <url>
+    <loc>https://reefarchive.org/about/contribute/index.html</loc>
+    <lastmod>2026-12-09T22:58:30.331Z</lastmod>
+  </url>
+  <url>
+    <loc>https://reefarchive.org/about/vocabulary/index.html</loc>
+    <lastmod>2026-12-09T22:58:30.331Z</lastmod>
+  </url>
+  <url>
+    <loc>https://reefarchive.org/index.html</loc>
+    <lastmod>2026-12-09T22:58:30.514Z</lastmod>
+  </url>
+  <url>
+    <loc>https://reefarchive.org/collections/index.html</loc>
+    <lastmod>2026-12-09T22:58:30.513Z</lastmod>
   </url>
 </urlset>
